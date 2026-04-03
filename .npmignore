@@ -1,0 +1,4 @@
+.config/
+.home/
+.npmrc
+node_modules/
