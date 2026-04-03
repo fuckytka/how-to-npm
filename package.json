@@ -1,0 +1,17 @@
+{
+  "name": "how-to-npm-work",
+  "version": "1.0.1",
+  "description": "Workshop package for how-to-npm exercises.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fuckytka/how-to-npm"
+  },
+  "type": "commonjs"
+}
